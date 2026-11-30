@@ -45,7 +45,6 @@
     freetype
     fontconfig
     glib
-    gtk2
     gtk3
     libxcrypt-legacy # required for Vivado
     python3
