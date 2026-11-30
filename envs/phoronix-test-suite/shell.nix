@@ -10,7 +10,6 @@ pkgs.stdenv.mkDerivation {
     popt
     libaio
     perl
-    pcre
     glibc.out
     glibc.static
     bc
